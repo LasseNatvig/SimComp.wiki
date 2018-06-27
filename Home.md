@@ -1,0 +1,5 @@
+## What is SimComp?
+Simulating Computers (SimComp) is a project created as an introduction to the fundamental concepts in the areas of computer architecture and organization, instruction sets, assembler programming, run time systems and simulation. This repository is intended to accommodate the learning material found [here](#). Most of the documentation is found in the learning material. Currently there exists two user interfaces for the simulator, guidelines for building these is found underneath. 
+
+## How do I use SimComp?
+There are two UIs that can be used to interact with the same simulator, one console and one graphical. The console has limited functionality but can easily be used to run multiple simulations in sequence. For guidance on how to use the console see the [how to use the console UI](#) page. The graphical UI one the other hand, has some extra functionality (e.g. editor and breakpoints), but is challenging to use for multiple simulations in sequence. For guidance on how to use the GUI see the [how to use the GUI](#) page.
