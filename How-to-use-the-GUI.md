@@ -20,7 +20,7 @@ The editor makes it easy to create and change programs. Currently, it lacks some
 Breakpoints are easily activated by pressing the leftmost line area in the editor. The line area is colored red when the breakpoint is activated. <b>Note:</b> Breakpoints are only effective through `Next` execution. 
 
 <img src="https://github.com/LasseNatvig/SimComp/blob/gui_1.4/_Wiki/_img/breakpoints.png" width="400" height="250"/><br>
-
+`Screenshot of the editor with breakpoints.`
 ### Execution table
 The execution table, accessed through the *Execution*-tab, shows relevant information during `Step` and `Next` execution. The information includes: 
 - Disassembled instructions
@@ -30,12 +30,29 @@ The execution table, accessed through the *Execution*-tab, shows relevant inform
 <img src="https://github.com/LasseNatvig/SimComp/blob/gui_1.4/_Wiki/_img/execution-table.png" width="400" height="250"/><br>
 `Screenshot of the execution table.`
 
-Setting breakpoint is done through the *Editor*
-### Memory Windows
-*Memory Windows* are intended as tools for analyzing the simulator memory. Open a *Memory Window* by navigating *View&rarr;Memory Window&rarr;New Memory Window* or through the shortcut *Shift+M*. 
-- #### Map
 
-- #### Display
+### Memory Windows
+*Memory Windows* are intended as tools for analyzing the simulator memory. Open a *Memory Window* by navigating *View&rarr;Memory Window&rarr;New Memory Window* or through the shortcut *Shift+M*. Next, you'll need to configure the window:
+- Choose address area
+- Choose memory type (Instruction or Data)
+- Give the window a name
+
+Press update to configure settings.
+ 
+<img src="https://github.com/LasseNatvig/SimComp/blob/gui_1.4/_Wiki/_img/memory-config.png" width="250" height="350"/><br>
+
+The *Memory Window* provides two ways of displaying memory, either through a table with hexadecimal values, or as a bitmap. To access these you'll have to pull the configuration-part to the side.
+
+#### Table
+The memory table displays the chosen memory area with hexadecimal values. The horizontal header labels specifies the base address, the vertical header labels specifies the 8 word offset. 
+
+<img src="https://github.com/LasseNatvig/SimComp/blob/gui_1.4/_Wiki/_img/memory-table.png" width="400" height="250"/><br>
+`Screenshot of table address area.`
+#### Bitmap
+It is also possible to view the memory area as a bitmap by clicking the *Bitmap* tab. The bitmap shows the memory area by interpreting each word as a grayscale value. You'll have to set the width, height and pixel size. if the area is to big for the window you might lose some of the memory area.
+
+<img src="https://github.com/LasseNatvig/SimComp/blob/gui_1.4/_Wiki/_img/memory-bitmap.png" width="250" height="300"/><br>
+`Screenshot of bitmap address area.`
 ### Performance Window
 
 ### Styles
